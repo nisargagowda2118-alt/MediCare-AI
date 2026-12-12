@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Smart Healthcare Assistant",
+  "description": "A modern blue-and-white smart healthcare dashboard featuring an AI health assistant, non-diagnostic symptom guidance, medicine reminders, personal health records, doctor consultations, appointment booking, and emergency support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
